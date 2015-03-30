@@ -2,4 +2,4 @@
 
 2. HelloWorld and Welcome.
 
-3. From the url into the controller and route data.
+3. The route path and the query string.
